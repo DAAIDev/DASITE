@@ -17,7 +17,7 @@ Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`.
     ```
     const routes: Routes = [
       {
-        path: '',
+        path: '',ttt
         component: IndexComponent,
         children: [
         ]
